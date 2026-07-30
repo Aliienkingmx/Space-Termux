@@ -1,0 +1,6 @@
+{
+  "name": "Game Space",
+  "description": "Gaming launcher, Game Turbo performance booster, floating in-game overlay tools, crosshair builder, and GitHub export guide.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
