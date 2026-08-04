@@ -52,7 +52,7 @@ jobs:
 
       - name: Publish Release
         if: startsWith(github.ref, 'refs/tags/v')
-        uses: softprops/action-gh-release@v2
+        uses: softprops/action-gh-release@v3
         with:
           files: GameSpaceTurbo-*.apk
           name: Game Space Turbo ${{ github.ref_name }}
